@@ -20,13 +20,11 @@
 
 ---
 
-## 🎯 What I'm looking for
+## A bit about me
 
-I'm actively looking for a **role where I get to work in English every day** — remote-first teams, international squads, or companies based abroad. After 6 years building software for Brazilian clients, my next step is to take everything I've learned and apply it in an English-speaking environment.
+6 years in, still curious. I run my own software consultancy and most days I'm the only dev on the project — design the database, build the backend, ship the frontend, deploy it. I like that loop.
 
-- 🌍 Open to **remote international roles** and relocation
-- 🗣️ English: **Professional working proficiency (B2)** — and I want to keep getting better by using it daily at work
-- 💼 Currently running my own consultancy (F A Cavalcante) and open to full-time opportunities
+Lately I've been looking for new challenges and projects where the day-to-day happens in English. My English is solid (B2) and the fastest way to keep leveling it up is using it at work. So if you've got something interesting going on, I'm happy to chat.
 
 ---
 
@@ -115,5 +113,5 @@ Large-scale edtech that grew from 300k → 800k paying students while I was ther
 ---
 
 <p align="center">
-  📬 Reach me at <a href="mailto:filipe.alvescavalcante@gmail.com">filipe.alvescavalcante@gmail.com</a> — happy to chat about <strong>remote roles in English-speaking teams</strong>.
+  📬 <a href="mailto:filipe.alvescavalcante@gmail.com">filipe.alvescavalcante@gmail.com</a> — say hi anytime.
 </p>
