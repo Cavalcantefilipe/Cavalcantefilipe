@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Filipe Alves Cavalcante 👋</h1>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer</strong> · 6+ years shipping production software end-to-end
+  <strong>Full-Stack Software Engineer</strong> · 6+ years shipping production software end to end
   <br/>
   Caraguatatuba, SP, Brazil · <a href="https://filipelab.com">filipelab.com</a>
 </p>
@@ -22,9 +22,9 @@
 
 ## A bit about me
 
-6 years in, still curious. I run my own software consultancy and most days I'm the only dev on the project — design the database, build the backend, ship the frontend, deploy it. I like that loop.
+6 years in, still curious. I run my own software consultancy and most days I'm the only dev on the project. Database, backend, frontend, deploy, all of it. I like that loop.
 
-Lately I've been looking for new challenges and projects where the day-to-day happens in English. My English is solid (B2) and the fastest way to keep leveling it up is using it at work. So if you've got something interesting going on, I'm happy to chat.
+Lately I've been looking for new challenges, especially projects where the day-to-day happens in English. My English is solid (B2) and the fastest way to keep leveling it up is using it at work. So if you've got something interesting going on, say hi.
 
 ---
 
@@ -83,23 +83,23 @@ Lately I've been looking for new challenges and projects where the day-to-day ha
 
 ## 💼 What I've been up to
 
-🏢 **Founder & Software Engineer @ F A Cavalcante** *(2018 – Present)*
-Currently working with **BrasilTec**: rebuilt their edtech platform from scratch in 6 weeks (NestJS + React/TypeScript) — now serving **4,854 users** and **6,415 enrollments**. Shipped AI features in production: OpenAI Whisper transcription in PT/EN/ES, lesson search over transcripts, AI-generated summaries with timestamps and an AI question generator.
+🏢 **Founder & Software Engineer @ F A Cavalcante** *(2018 - Present)*
+Currently working with **BrasilTec**. Rebuilt their edtech platform from scratch in 6 weeks with NestJS and React/TypeScript. Today the platform serves **4,854 users** and **6,415 enrollments**. Also shipped AI features in production: OpenAI Whisper transcription in PT, EN and ES, lesson search over transcripts, auto-generated lesson summaries with video timestamps and an AI question generator.
 
-🎓 **Software Engineer @ Gran Cursos Online** *(Dec 2021 – Jun 2025)*
-Large-scale edtech that grew from 300k → 800k paying students while I was there. Led a MySQL → PostgreSQL migration that saved **$1,000+/month**, published a shared React component library on NPM used across 4 repos, and rebuilt the marketing site (Lighthouse Performance **7 → 76**, SEO **28 → 95**).
+🎓 **Software Engineer @ Gran Cursos Online** *(Dec 2021 - Jun 2025)*
+Large-scale edtech that grew from 300k to 800k paying students while I was there. Led a MySQL to PostgreSQL migration that saved **$1,000+/month**, published a shared React component library on NPM used across 4 repos, and rebuilt the marketing site (Lighthouse Performance went from **7 to 76**, SEO **28 to 95**).
 
-📰 **Software Engineer @ Grupo Estado** *(Jul – Dec 2021)* — cut Search Console errors by 50%+ across major Brazilian news platforms.
+📰 **Software Engineer @ Grupo Estado** *(Jul - Dec 2021)*. Cut Search Console errors by 50%+ across major Brazilian news platforms.
 
-🎨 **Software Engineer @ Olivas Digital** *(Jul 2020 – Jul 2021)* — full-stack across 13 agency clients; introduced CI/CD that replaced FTP deploys.
+🎨 **Software Engineer @ Olivas Digital** *(Jul 2020 - Jul 2021)*. Full-stack across 13 agency clients. Introduced CI/CD that replaced FTP deploys.
 
-⚙️ **Software Engineer @ Gênesis Tecnologia e Inovação** *(Dec 2018 – Jun 2020)* — rebuilt a legacy Java/PHP 5.6 system in Laravel with 80% PHPUnit coverage.
+⚙️ **Software Engineer @ Gênesis Tecnologia e Inovação** *(Dec 2018 - Jun 2020)*. Rebuilt a legacy Java/PHP 5.6 system in Laravel with 80% PHPUnit coverage.
 
 ---
 
 ## 🌐 Featured project
 
-🔗 **[filipelab.com](https://filipelab.com)** — my personal site/lab, built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion** and **React Router**. Backend runs on **Laravel** with hosting on **AWS**.
+🔗 **[filipelab.com](https://filipelab.com)**, my personal site and lab. Built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion** and **React Router**. Backend runs on **Laravel** with hosting on **AWS**.
 
 ---
 
@@ -113,5 +113,5 @@ Large-scale edtech that grew from 300k → 800k paying students while I was ther
 ---
 
 <p align="center">
-  📬 <a href="mailto:filipe.alvescavalcante@gmail.com">filipe.alvescavalcante@gmail.com</a> — say hi anytime.
+  📬 <a href="mailto:filipe.alvescavalcante@gmail.com">filipe.alvescavalcante@gmail.com</a>
 </p>
