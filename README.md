@@ -29,13 +29,14 @@
 ```bash
 filipe@filipelab:~$ cat about.txt
 
-6 years in, still curious. I run my own software consultancy and most days
-I'm the only dev on the project. Database, backend, frontend, deploy,
+6+ years in, still curious. These days I'm a Senior Full-Stack Software
+Engineer at BrasilTec — multi-tenant ERP, B2B marketplace and an online
+university I rebuilt from scratch and run as the only dev — while keeping
+my own software consultancy going. Database, backend, frontend, deploy,
 all of it. I like that loop.
 
-Lately I've been looking for new challenges, especially projects where the
-day-to-day happens in English (B2 and leveling up). If you've got something
-interesting going on, say hi.
+I'm always up for projects where the day-to-day happens in English
+(B2 and leveling up). If you've got something interesting going on, say hi.
 ```
 
 ---
