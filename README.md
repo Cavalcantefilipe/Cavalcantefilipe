@@ -95,32 +95,26 @@ interesting going on, say hi.
 
 ## `$ git log --experience`
 
-🏢 **Founder & Software Engineer @ F A Cavalcante** *(2018 - Present)*
-Currently working with **BrasilTec**. Rebuilt their edtech platform from scratch in 6 weeks with NestJS and React/TypeScript. Today the platform serves **4,854 users** and **6,415 enrollments**. Also shipped AI features in production: OpenAI Whisper transcription in PT, EN and ES, lesson search over transcripts, auto-generated lesson summaries with video timestamps and an AI question generator.
+🏢 **Senior Full-Stack Software Engineer @ BrasilTec** *(Jul 2025 - Present)*
+Multi-tenant ERP and B2B marketplace plus the company's online university — 6 tenant databases, sole developer on the university. Rebuilt the edtech platform from scratch in 6 weeks with NestJS + React/TypeScript; it now serves **5,143 users**, **6,983 enrollments** and 10 published courses. Shipped AI in production: OpenAI Whisper transcription in PT, EN and ES, lesson search over transcripts, auto summaries with video timestamps and an AI question generator. Cut the heaviest product query from **1.21s to 47ms (26x)** and up to 99.7% of database round-trips across a 6-tenant PostgreSQL system, built an automated captioning pipeline covering **100+ hours of video**, and cut the app server footprint by 50%+ by moving assets to S3 + CDN.
+
+🛠️ **Founder & Software Engineer @ F A Cavalcante** *(2018 - Present)*
+My own software consultancy — full-stack delivery from database design to deployment, almost always as the only developer, for clients in edtech, media, e-commerce and marketing. Recently: built a social media tool for the Flexi content team (cut long videos into reels/shorts, YouTube import, Instagram + TikTok scheduling — ~40% less manual work) and saved clients **$500+/month** cleaning up idle AWS resources.
 
 🎓 **Software Engineer @ Gran Cursos Online** *(Dec 2021 - Jun 2025)*
-Large-scale edtech that grew from 300k to 800k paying students while I was there. Led a MySQL to PostgreSQL migration that saved **$1,000+/month**, published a shared React component library on NPM used across 4 repos, and rebuilt the marketing site (Lighthouse Performance went from **7 to 76**, SEO **28 to 95**).
+Large-scale edtech that grew from 300k to 800k paying students while I was there. Led a MySQL to PostgreSQL migration that saved **$1,000+/month**, published a shared React component library on NPM used across 4 repos, and shipped the Black Friday campaign in 5 days against a 10-day deadline — it beat the R$10M first-day target and closed at **R$16M**. Rebuilt the marketing site: Lighthouse Performance **7 to 76**, Accessibility **36 to 93**, SEO **28 to 95**.
 
-📰 **Software Engineer @ Grupo Estado** *(Jul - Dec 2021)*. Cut Search Console errors by 50%+ across major Brazilian news platforms.
+📰 **Software Engineer @ Grupo Estado** *(Jul - Dec 2021)*. One of Brazil's largest media groups. Cut Google Search Console errors by 50%+ (from 20,000+ daily), built a bot that tested payments on every deploy, and a content indexing system that stopped **500+ broken links/month** across 3 news platforms.
 
-🎨 **Software Engineer @ Olivas Digital** *(Jul 2020 - Jul 2021)*. Full-stack across 13 agency clients. Introduced CI/CD that replaced FTP deploys.
+🎨 **Software Engineer @ Olivas Digital** *(Jul 2020 - Jul 2021)*. Full-stack across 13 agency clients. Introduced CI/CD that replaced FTP deploys, and integrated anti-fraud APIs for an animal-rescue charity that cut chargebacks by **40%**.
 
-⚙️ **Software Engineer @ Gênesis Tecnologia e Inovação** *(Dec 2018 - Jun 2020)*. Rebuilt a legacy Java/PHP 5.6 system in Laravel with 80% PHPUnit coverage.
+⚙️ **Software Engineer @ Gênesis Tecnologia e Inovação** *(Dec 2018 - Jun 2020)*. Rebuilt a legacy Java/PHP 5.6 system in Laravel with 80% PHPUnit coverage and CI/CD running the full suite on every push.
 
 ---
 
 ## `$ open filipelab.com`
 
 🔗 **[filipelab.com](https://filipelab.com)** — my personal site and lab. Frontend built with **Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4** and **Framer Motion**. Backend runs on **Laravel** with **PostgreSQL**, hosted on **AWS**.
-
----
-
-## `$ gh stats`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cavalcantefilipe&show_icons=true&hide_border=true&count_private=true&bg_color=0b0d0c&title_color=34d28f&text_color=e8ece9&icon_color=34d28f" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cavalcantefilipe&layout=compact&hide_border=true&bg_color=0b0d0c&title_color=34d28f&text_color=e8ece9" alt="Top languages"/>
-</p>
 
 ---
 
