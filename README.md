@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Filipe Alves Cavalcante 👋</h1>
+<p align="center">
+  <a href="https://filipelab.com">
+    <img src="assets/banner.svg" alt="Filipe Alves Cavalcante — Full-Stack Software Engineer" width="100%"/>
+  </a>
+</p>
 
 <p align="center">
   <strong>Full-Stack Software Engineer</strong> · 6+ years shipping production software end to end
@@ -8,80 +12,88 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/cavalcante-filipe">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-111514?style=for-the-badge&logo=linkedin&logoColor=34d28f" alt="LinkedIn"/>
   </a>
   <a href="mailto:filipe.alvescavalcante@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-111514?style=for-the-badge&logo=gmail&logoColor=34d28f" alt="Email"/>
   </a>
   <a href="https://filipelab.com">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/filipelab.com-0b0d0c?style=for-the-badge&logo=googlechrome&logoColor=34d28f" alt="Portfolio"/>
   </a>
 </p>
 
 ---
 
-## A bit about me
+## `$ whoami`
 
-6 years in, still curious. I run my own software consultancy and most days I'm the only dev on the project. Database, backend, frontend, deploy, all of it. I like that loop.
+```bash
+filipe@filipelab:~$ cat about.txt
 
-Lately I've been looking for new challenges, especially projects where the day-to-day happens in English. My English is solid (B2) and the fastest way to keep leveling it up is using it at work. So if you've got something interesting going on, say hi.
+6 years in, still curious. I run my own software consultancy and most days
+I'm the only dev on the project. Database, backend, frontend, deploy,
+all of it. I like that loop.
+
+Lately I've been looking for new challenges, especially projects where the
+day-to-day happens in English (B2 and leveling up). If you've got something
+interesting going on, say hi.
+```
 
 ---
 
-## 🧰 Tech I work with daily
+## `$ ls tech/`
 
 ### Languages
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-111514?style=flat-square&logo=php&logoColor=34d28f)
+![TypeScript](https://img.shields.io/badge/TypeScript-111514?style=flat-square&logo=typescript&logoColor=34d28f)
+![JavaScript](https://img.shields.io/badge/JavaScript-111514?style=flat-square&logo=javascript&logoColor=34d28f)
+![Java](https://img.shields.io/badge/Java-111514?style=flat-square&logo=openjdk&logoColor=34d28f)
 
 ### Backend
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-111514?style=flat-square&logo=laravel&logoColor=34d28f)
+![NestJS](https://img.shields.io/badge/NestJS-111514?style=flat-square&logo=nestjs&logoColor=34d28f)
+![Node.js](https://img.shields.io/badge/Node.js-111514?style=flat-square&logo=node.js&logoColor=34d28f)
+![Express](https://img.shields.io/badge/Express-111514?style=flat-square&logo=express&logoColor=34d28f)
 
 ### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-111514?style=flat-square&logo=react&logoColor=34d28f)
+![Next.js](https://img.shields.io/badge/Next.js-111514?style=flat-square&logo=next.js&logoColor=34d28f)
+![Vue.js](https://img.shields.io/badge/Vue.js-111514?style=flat-square&logo=vue.js&logoColor=34d28f)
+![React Native](https://img.shields.io/badge/React_Native-111514?style=flat-square&logo=react&logoColor=34d28f)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111514?style=flat-square&logo=tailwindcss&logoColor=34d28f)
+![Vite](https://img.shields.io/badge/Vite-111514?style=flat-square&logo=vite&logoColor=34d28f)
 
 ### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111514?style=flat-square&logo=postgresql&logoColor=34d28f)
+![MySQL](https://img.shields.io/badge/MySQL-111514?style=flat-square&logo=mysql&logoColor=34d28f)
+![MongoDB](https://img.shields.io/badge/MongoDB-111514?style=flat-square&logo=mongodb&logoColor=34d28f)
+![Redis](https://img.shields.io/badge/Redis-111514?style=flat-square&logo=redis&logoColor=34d28f)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-111514?style=flat-square&logo=amazondynamodb&logoColor=34d28f)
+![SQL Server](https://img.shields.io/badge/SQL_Server-111514?style=flat-square&logo=microsoftsqlserver&logoColor=34d28f)
 
 ### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-111514?style=flat-square&logo=amazonwebservices&logoColor=34d28f)
+![AWS Lambda](https://img.shields.io/badge/Lambda-111514?style=flat-square&logo=awslambda&logoColor=34d28f)
+![Azure](https://img.shields.io/badge/Azure-111514?style=flat-square&logo=microsoftazure&logoColor=34d28f)
+![Docker](https://img.shields.io/badge/Docker-111514?style=flat-square&logo=docker&logoColor=34d28f)
+![Linux](https://img.shields.io/badge/Linux-111514?style=flat-square&logo=linux&logoColor=34d28f)
+![GitHub Actions](https://img.shields.io/badge/CI/CD-111514?style=flat-square&logo=githubactions&logoColor=34d28f)
 
 ### AI & Integrations
-![OpenAI](https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram_API-E4405F?style=flat-square&logo=instagram&logoColor=white)
-![TikTok](https://img.shields.io/badge/TikTok_API-000000?style=flat-square&logo=tiktok&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_Whisper-111514?style=flat-square&logo=openai&logoColor=34d28f)
+![Claude](https://img.shields.io/badge/Claude_Code-111514?style=flat-square&logo=anthropic&logoColor=34d28f)
+![Instagram](https://img.shields.io/badge/Instagram_API-111514?style=flat-square&logo=instagram&logoColor=34d28f)
+![TikTok](https://img.shields.io/badge/TikTok_API-111514?style=flat-square&logo=tiktok&logoColor=34d28f)
 
 ### Testing & Architecture
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-3776AB?style=flat-square&logo=php&logoColor=white)
-![TDD](https://img.shields.io/badge/TDD-2C7A2C?style=flat-square&logoColor=white)
-![DDD](https://img.shields.io/badge/Domain--Driven_Design-1F2937?style=flat-square&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-0EA5E9?style=flat-square&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-111514?style=flat-square&logo=jest&logoColor=34d28f)
+![PHPUnit](https://img.shields.io/badge/PHPUnit-111514?style=flat-square&logo=php&logoColor=34d28f)
+![TDD](https://img.shields.io/badge/TDD-111514?style=flat-square&logoColor=34d28f)
+![DDD](https://img.shields.io/badge/Domain--Driven_Design-111514?style=flat-square&logoColor=34d28f)
+![Microservices](https://img.shields.io/badge/Microservices-111514?style=flat-square&logoColor=34d28f)
 
 ---
 
-## 💼 What I've been up to
+## `$ git log --experience`
 
 🏢 **Founder & Software Engineer @ F A Cavalcante** *(2018 - Present)*
 Currently working with **BrasilTec**. Rebuilt their edtech platform from scratch in 6 weeks with NestJS and React/TypeScript. Today the platform serves **4,854 users** and **6,415 enrollments**. Also shipped AI features in production: OpenAI Whisper transcription in PT, EN and ES, lesson search over transcripts, auto-generated lesson summaries with video timestamps and an AI question generator.
@@ -97,17 +109,17 @@ Large-scale edtech that grew from 300k to 800k paying students while I was there
 
 ---
 
-## 🌐 Featured project
+## `$ open filipelab.com`
 
-🔗 **[filipelab.com](https://filipelab.com)**, my personal site and lab. Built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion** and **React Router**. Backend runs on **Laravel** with hosting on **AWS**.
+🔗 **[filipelab.com](https://filipelab.com)** — my personal site and lab. Frontend built with **Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4** and **Framer Motion**. Backend runs on **Laravel** with **PostgreSQL**, hosted on **AWS**.
 
 ---
 
-## 📊 GitHub stats
+## `$ gh stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cavalcantefilipe&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cavalcantefilipe&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Cavalcantefilipe&show_icons=true&hide_border=true&count_private=true&bg_color=0b0d0c&title_color=34d28f&text_color=e8ece9&icon_color=34d28f" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cavalcantefilipe&layout=compact&hide_border=true&bg_color=0b0d0c&title_color=34d28f&text_color=e8ece9" alt="Top languages"/>
 </p>
 
 ---

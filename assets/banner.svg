@@ -1,0 +1,40 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Filipe Alves Cavalcante — Full-Stack Software Engineer">
+  <!-- Paleta espelhada de filipelab.com: ink #0b0d0c, raised #111514, accent #34d28f -->
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="#0b0d0c"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <!-- Barra de terminal -->
+  <rect x="0" y="0" width="1200" height="44" fill="#0e1110"/>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#1d2420" stroke-width="1"/>
+  <circle cx="28" cy="22" r="6" fill="#2a3330"/>
+  <circle cx="50" cy="22" r="6" fill="#2a3330"/>
+  <circle cx="72" cy="22" r="6" fill="#34d28f" opacity="0.8"/>
+  <text x="600" y="27" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="13" fill="#78857c">filipe@filipelab: ~</text>
+
+  <!-- Prompt -->
+  <text x="64" y="120" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="18">
+    <tspan fill="#34d28f">$</tspan>
+    <tspan fill="#9aa59e" dx="8">whoami</tspan>
+  </text>
+
+  <!-- Nome -->
+  <text x="64" y="182" font-family="'Space Grotesk',ui-sans-serif,system-ui,sans-serif" font-size="52" font-weight="700" fill="#e8ece9">Filipe Alves Cavalcante<tspan fill="#34d28f">_</tspan></text>
+
+  <!-- Cursor piscando -->
+  <rect x="64" y="204" width="14" height="4" fill="#34d28f">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Subtítulo -->
+  <text x="64" y="246" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="17" fill="#9aa59e">full-stack software engineer</text>
+  <text x="64" y="276" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="15" fill="#78857c">php · typescript · laravel · react · next.js · aws</text>
+
+  <!-- Assinatura verde na base -->
+  <rect x="0" y="297" width="1200" height="3" fill="#34d28f"/>
+</svg>
