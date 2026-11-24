@@ -1,4 +1,4 @@
-<p align="center"><a href="https://filipelab.com"><img src="assets/banner.svg" alt="Filipe Alves Cavalcante — Senior Software Engineer" width="100%" /></a></p>
+<p align="center"><a href="https://filipelab.com"><img src="assets/banner.svg?v=20261124" alt="Filipe Alves Cavalcante — Senior Software Engineer" width="100%" /></a></p>
 
 # Filipe Cavalcante
 
