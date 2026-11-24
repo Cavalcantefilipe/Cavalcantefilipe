@@ -1,124 +1,76 @@
-<p align="center">
-  <a href="https://filipelab.com">
-    <img src="assets/banner.svg" alt="Filipe Alves Cavalcante — Full-Stack Software Engineer" width="100%"/>
-  </a>
-</p>
+<p align="center"><a href="https://filipelab.com"><img src="assets/banner.svg" alt="Filipe Alves Cavalcante — Senior Software Engineer" width="100%" /></a></p>
 
-<p align="center">
-  <strong>Full-Stack Software Engineer</strong> · 6+ years shipping production software end to end
-  <br/>
-  Caraguatatuba, SP, Brazil · <a href="https://filipelab.com">filipelab.com</a>
-</p>
+# Filipe Cavalcante
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cavalcante-filipe">
-    <img src="https://img.shields.io/badge/LinkedIn-111514?style=for-the-badge&logo=linkedin&logoColor=34d28f" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:filipe.alvescavalcante@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111514?style=for-the-badge&logo=gmail&logoColor=34d28f" alt="Email"/>
-  </a>
-  <a href="https://filipelab.com">
-    <img src="https://img.shields.io/badge/filipelab.com-0b0d0c?style=for-the-badge&logo=googlechrome&logoColor=34d28f" alt="Portfolio"/>
-  </a>
-</p>
+**Senior Software Engineer | Backend & Full Stack | Secure Development & AppSec**
 
----
+Building web applications and APIs since 2018 with **Node.js, TypeScript, NestJS, PHP/Laravel, React, and PostgreSQL**. I work from architecture and database design through deployment and production maintenance. Application Security strengthens my software engineering work.
 
-## `$ whoami`
+[Portfolio](https://filipelab.com) · [LinkedIn](https://www.linkedin.com/in/cavalcante-filipe/) · [Email](mailto:filipe.alvescavalcante@gmail.com) · [Português](#português)
 
-```bash
-filipe@filipelab:~$ cat about.txt
+Open to **Senior Software Engineer, Backend Developer, and Full Stack Developer** opportunities, remote from Brazil.
 
-6+ years in, still curious. These days I'm a Senior Full-Stack Software
-Engineer at BrasilTec — multi-tenant ERP, B2B marketplace and an online
-university I rebuilt from scratch and run as the only dev — while keeping
-my own software consultancy going. Database, backend, frontend, deploy,
-all of it. I like that loop.
+## Selected projects
 
-I'm always up for projects where the day-to-day happens in English
-(B2 and leveling up). If you've got something interesting going on, say hi.
-```
+| Project | My contribution | Evidence |
+| --- | --- | --- |
+| TEM AQUI Achadinhos | Go / Next.js product, custom short links, authentication and session controls | [Live product](https://temaquiachadinhos.com.br) · [Technical case](https://filipelab.com/cases/temaqui-secure-development). Source remains private. |
+| BrasilTec learning platform | Rebuilt the legacy application with NestJS, React, and TypeScript; APIs, UI, administration, and data migration | [Platform](https://universidade.brasiltec.ind.br/) · [Professional experience](https://filipelab.com/#experience). Client source remains private. |
+| Pokémon Battle Simulator | Next.js UI, Laravel API, PostgreSQL persistence, and integration with a Node.js battle service | [Demo](https://filipelab.com/pokemon-battle) · [Architecture case](https://filipelab.com/cases/pokemon-service-architecture) |
 
----
+The Pokémon project uses the existing **@pkmn/sim** engine. My contribution is the application, orchestration, and service integration.
 
-## `$ ls tech/`
+**Public code:** [Next.js frontend](https://github.com/Cavalcantefilipe/MyFrankstein-React) · [Laravel API](https://github.com/Cavalcantefilipe/myFranksteinBackEnd) · [Node.js simulator](https://github.com/Cavalcantefilipe/MyPokemonBattleSimulate)
 
-### Languages
-![PHP](https://img.shields.io/badge/PHP-111514?style=flat-square&logo=php&logoColor=34d28f)
-![TypeScript](https://img.shields.io/badge/TypeScript-111514?style=flat-square&logo=typescript&logoColor=34d28f)
-![JavaScript](https://img.shields.io/badge/JavaScript-111514?style=flat-square&logo=javascript&logoColor=34d28f)
-![Java](https://img.shields.io/badge/Java-111514?style=flat-square&logo=openjdk&logoColor=34d28f)
+## Technical cases
 
-### Backend
-![Laravel](https://img.shields.io/badge/Laravel-111514?style=flat-square&logo=laravel&logoColor=34d28f)
-![NestJS](https://img.shields.io/badge/NestJS-111514?style=flat-square&logo=nestjs&logoColor=34d28f)
-![Node.js](https://img.shields.io/badge/Node.js-111514?style=flat-square&logo=node.js&logoColor=34d28f)
-![Express](https://img.shields.io/badge/Express-111514?style=flat-square&logo=express&logoColor=34d28f)
+- **[Up-to-date technology is not enough for a secure integration](case-studies/third-party-integrations.en.md)** — An educational scenario about trust in third-party components, content rendering, and testing beyond the happy path. [PT](case-studies/third-party-integrations.pt.md)
+- **[Performance and security in a legacy system](case-studies/postgresql-performance.en.md)** — PostgreSQL queries, SQL injection remediation, and an explicit distinction between production results and validation tests. [PT](case-studies/postgresql-performance.pt.md)
+- **[TEM AQUI with authentication and sessions built into the product](case-studies/temaqui-secure-development.en.md)** — An affiliate storefront with Go, Next.js, and PostgreSQL: concrete controls in the backend and browser integration. [PT](case-studies/temaqui-secure-development.pt.md)
+- **[A Pokémon simulator split by responsibility](case-studies/pokemon-service-architecture.en.md)** — Next.js for the UI, Laravel for the API, and a Node.js simulation service, with public code to inspect the decisions. [PT](case-studies/pokemon-service-architecture.pt.md)
 
-### Frontend
-![React](https://img.shields.io/badge/React-111514?style=flat-square&logo=react&logoColor=34d28f)
-![Next.js](https://img.shields.io/badge/Next.js-111514?style=flat-square&logo=next.js&logoColor=34d28f)
-![Vue.js](https://img.shields.io/badge/Vue.js-111514?style=flat-square&logo=vue.js&logoColor=34d28f)
-![React Native](https://img.shields.io/badge/React_Native-111514?style=flat-square&logo=react&logoColor=34d28f)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111514?style=flat-square&logo=tailwindcss&logoColor=34d28f)
-![Vite](https://img.shields.io/badge/Vite-111514?style=flat-square&logo=vite&logoColor=34d28f)
+The third-party integration article uses a **fictional scenario and original example code**. It does not disclose a real target, vendor, exploit sequence, or proprietary code.
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111514?style=flat-square&logo=postgresql&logoColor=34d28f)
-![MySQL](https://img.shields.io/badge/MySQL-111514?style=flat-square&logo=mysql&logoColor=34d28f)
-![MongoDB](https://img.shields.io/badge/MongoDB-111514?style=flat-square&logo=mongodb&logoColor=34d28f)
-![Redis](https://img.shields.io/badge/Redis-111514?style=flat-square&logo=redis&logoColor=34d28f)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-111514?style=flat-square&logo=amazondynamodb&logoColor=34d28f)
-![SQL Server](https://img.shields.io/badge/SQL_Server-111514?style=flat-square&logo=microsoftsqlserver&logoColor=34d28f)
+## Experience and measured results
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-111514?style=flat-square&logo=amazonwebservices&logoColor=34d28f)
-![AWS Lambda](https://img.shields.io/badge/Lambda-111514?style=flat-square&logo=awslambda&logoColor=34d28f)
-![Azure](https://img.shields.io/badge/Azure-111514?style=flat-square&logo=microsoftazure&logoColor=34d28f)
-![Docker](https://img.shields.io/badge/Docker-111514?style=flat-square&logo=docker&logoColor=34d28f)
-![Linux](https://img.shields.io/badge/Linux-111514?style=flat-square&logo=linux&logoColor=34d28f)
-![GitHub Actions](https://img.shields.io/badge/CI/CD-111514?style=flat-square&logo=githubactions&logoColor=34d28f)
+**BrasilTec · Senior Full-Stack Software Engineer · Jul 2025–present**
 
-### AI & Integrations
-![OpenAI](https://img.shields.io/badge/OpenAI_Whisper-111514?style=flat-square&logo=openai&logoColor=34d28f)
-![Claude](https://img.shields.io/badge/Claude_Code-111514?style=flat-square&logo=anthropic&logoColor=34d28f)
-![Instagram](https://img.shields.io/badge/Instagram_API-111514?style=flat-square&logo=instagram&logoColor=34d28f)
-![TikTok](https://img.shields.io/badge/TikTok_API-111514?style=flat-square&logo=tiktok&logoColor=34d28f)
+- Rebuilt the learning platform and contributed to a multi-tenant ERP and B2B marketplace.
+- **Production:** a legacy PHP query went from approximately **470 ms to 0.18 ms**; I also remediated a SQL injection vulnerability in the same flow without changing the schema.
+- **Production:** a PostgreSQL polling query went from **653 ms to 1.9 ms**, with a recorded **98.92% cache hit ratio**.
+- **Production:** recovered **82 GB** of disk space and eliminated roughly **3% packet loss** on a host with **147 containers**, without service interruption.
+- **Validation tests:** N+1 work showed up to **99.7% fewer queries**, with one flow from **1.21 s to 47 ms** and no discrepancies across **65,000 products**. These are **not confirmed production measurements**.
 
-### Testing & Architecture
-![Jest](https://img.shields.io/badge/Jest-111514?style=flat-square&logo=jest&logoColor=34d28f)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-111514?style=flat-square&logo=php&logoColor=34d28f)
-![TDD](https://img.shields.io/badge/TDD-111514?style=flat-square&logoColor=34d28f)
-![DDD](https://img.shields.io/badge/Domain--Driven_Design-111514?style=flat-square&logoColor=34d28f)
-![Microservices](https://img.shields.io/badge/Microservices-111514?style=flat-square&logoColor=34d28f)
+These measurements describe specific paths and observations, not whole-system latency or a general SLA. The [performance case](case-studies/postgresql-performance.en.md) explains their limits.
 
----
+**Gran Cursos · Senior Software Engineer · Dec 2021–Jun 2025**
 
-## `$ git log --experience`
+Led a MySQL-to-PostgreSQL migration, published a shared React component library, built a reusable theming layer for campaigns, and created a CMS to support independent publishing by marketing. Worked with product and content teams to resolve a recurring question-ordering issue.
 
-🏢 **Senior Full-Stack Software Engineer @ BrasilTec** *(Jul 2025 - Present)*
-Multi-tenant ERP and B2B marketplace plus the company's online university — 6 tenant databases, sole developer on the university. Rebuilt the edtech platform from scratch in 6 weeks with NestJS + React/TypeScript; it now serves **5,143 users**, **6,983 enrollments** and 10 published courses. Shipped AI in production: OpenAI Whisper transcription in PT, EN and ES, lesson search over transcripts, auto summaries with video timestamps and an AI question generator. Cut the heaviest product query from **1.21s to 47ms (26x)** and up to 99.7% of database round-trips across a 6-tenant PostgreSQL system, built an automated captioning pipeline covering **100+ hours of video**, and cut the app server footprint by 50%+ by moving assets to S3 + CDN.
+**F A Cavalcante · Founder and Software Engineer · Since Dec 2018**
 
-🛠️ **Founder & Software Engineer @ F A Cavalcante** *(2018 - Present)*
-My own software consultancy — full-stack delivery from database design to deployment, almost always as the only developer, for clients in edtech, media, e-commerce and marketing. Recently: built a social media tool for the Flexi content team (cut long videos into reels/shorts, YouTube import, Instagram + TikTok scheduling — ~40% less manual work) and saved clients **$500+/month** cleaning up idle AWS resources.
+Independent consultancy for education, media, e-commerce, and marketing. Consultancy work was paused from Dec 2021 to Jun 2025 during full-time employment at Gran Cursos. Contracts include BrasilTec, Grupo Estado, Olivas Digital, and Gênesis; they are detailed in the [portfolio](https://filipelab.com/#experience).
 
-🎓 **Software Engineer @ Gran Cursos Online** *(Dec 2021 - Jun 2025)*
-Large-scale edtech that grew from 300k to 800k paying students while I was there. Led a MySQL to PostgreSQL migration that saved **$1,000+/month**, published a shared React component library on NPM used across 4 repos, and shipped the Black Friday campaign in 5 days against a 10-day deadline — it beat the R$10M first-day target and closed at **R$16M**. Rebuilt the marketing site: Lighthouse Performance **7 to 76**, Accessibility **36 to 93**, SEO **28 to 95**.
+## Core stack
 
-📰 **Software Engineer @ Grupo Estado** *(Jul - Dec 2021)*. One of Brazil's largest media groups. Cut Google Search Console errors by 50%+ (from 20,000+ daily), built a bot that tested payments on every deploy, and a content indexing system that stopped **500+ broken links/month** across 3 news platforms.
+- **Backend:** Node.js, TypeScript, NestJS, PHP, Laravel, REST APIs.
+- **Frontend:** React, Next.js, TypeScript.
+- **Data and delivery:** PostgreSQL, MySQL, AWS, Docker, Linux, CI/CD.
+- **Engineering practice:** automated tests, production troubleshooting, code review, secure development.
 
-🎨 **Software Engineer @ Olivas Digital** *(Jul 2020 - Jul 2021)*. Full-stack across 13 agency clients. Introduced CI/CD that replaced FTP deploys, and integrated anti-fraud APIs for an animal-rescue charity that cut chargebacks by **40%**.
+## Português
 
-⚙️ **Software Engineer @ Gênesis Tecnologia e Inovação** *(Dec 2018 - Jun 2020)*. Rebuilt a legacy Java/PHP 5.6 system in Laravel with 80% PHPUnit coverage and CI/CD running the full suite on every push.
+**Engenheiro de Software Sênior | Backend e Full Stack | Desenvolvimento Seguro e AppSec**
 
----
+Atuo desde 2018 na construção de aplicações web e APIs, da arquitetura e do banco de dados ao deploy e à manutenção em produção. Trabalho com Node.js, TypeScript, NestJS, PHP/Laravel, React e PostgreSQL. Segurança de Aplicações é um diferencial da minha atuação em desenvolvimento.
 
-## `$ open filipelab.com`
+Busco oportunidades sênior de backend e full stack, remotas. Meus destaques são o **TEM AQUI**, a **plataforma de cursos da BrasilTec** e a **integração entre os três serviços do simulador Pokémon**.
 
-🔗 **[filipelab.com](https://filipelab.com)** — my personal site and lab. Frontend built with **Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4** and **Framer Motion**. Backend runs on **Laravel** with **PostgreSQL**, hosted on **AWS**.
+Os resultados de **1,21 s para 47 ms** e de até **99,7% menos consultas** pertencem a **testes de validação**, não a uma medição confirmada em produção. Os resultados de produção e seus limites estão separados no caso de PostgreSQL.
 
----
+- [Tecnologia atualizada não basta para uma integração segura](case-studies/third-party-integrations.pt.md)
+- [Performance e segurança em um sistema legado](case-studies/postgresql-performance.pt.md)
+- [TEM AQUI com autenticação e sessão no desenho do produto](case-studies/temaqui-secure-development.pt.md)
+- [Um simulador Pokémon dividido por responsabilidades](case-studies/pokemon-service-architecture.pt.md)
 
-<p align="center">
-  📬 <a href="mailto:filipe.alvescavalcante@gmail.com">filipe.alvescavalcante@gmail.com</a>
-</p>
+[Portfólio em português](https://filipelab.com/pt) · [LinkedIn](https://www.linkedin.com/in/cavalcante-filipe/)

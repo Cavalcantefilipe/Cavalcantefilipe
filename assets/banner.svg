@@ -1,4 +1,4 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Filipe Alves Cavalcante — Full-Stack Software Engineer">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Filipe Alves Cavalcante — Senior Software Engineer">
   <!-- Paleta espelhada de filipelab.com: ink #0b0d0c, raised #111514, accent #34d28f -->
   <defs>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
@@ -32,8 +32,8 @@
   </rect>
 
   <!-- Subtítulo -->
-  <text x="64" y="246" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="17" fill="#9aa59e">full-stack software engineer</text>
-  <text x="64" y="276" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="15" fill="#78857c">php · typescript · laravel · react · next.js · aws</text>
+  <text x="64" y="246" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="17" fill="#9aa59e">senior software engineer · backend &amp; full stack</text>
+  <text x="64" y="276" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="15" fill="#78857c">node.js · typescript · php · react · secure development</text>
 
   <!-- Assinatura verde na base -->
   <rect x="0" y="297" width="1200" height="3" fill="#34d28f"/>

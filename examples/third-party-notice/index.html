@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conteúdo externo como texto</title>
+<style>
+  body { font: 18px/1.6 system-ui; max-width: 720px; margin: 3rem auto; padding: 1.5rem; color: #e8ece9; background: #0b0d0c; }
+  textarea { box-sizing: border-box; width: 100%; min-height: 7rem; padding: 1rem; font: inherit; }
+  button { margin: 1rem 0; padding: .6rem 1.2rem; font: inherit; cursor: pointer; }
+  #notice { border: 1px solid #34d28f; padding: 1rem; overflow-wrap: anywhere; }
+  #status { min-height: 2rem; }
+</style>
+<main>
+  <h1>Uma integração que recebe texto</h1>
+  <p>Exemplo didático independente. A mensagem abaixo representa um campo de uma resposta JSON fictícia. Nenhuma chamada externa é feita.</p>
+  <form id="form">
+    <label for="message">Mensagem do serviço externo</label>
+    <textarea id="message"><strong>Texto de demonstração</strong></textarea>
+    <button>Renderizar como texto</button>
+  </form>
+  <div id="notice" aria-live="polite">A mensagem aparecerá aqui.</div>
+  <p id="status" role="status"></p>
+  <p>A marcação deve aparecer literalmente. O contrato limita a mensagem a 500 unidades UTF-16; <code>textContent</code> evita interpretar o conteúdo como HTML.</p>
+</main>
+<script type="module">
+  import { renderNotice } from './notice.mjs';
+  const form = document.querySelector('#form');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    try {
+      renderNotice(document.querySelector('#notice'), { message: document.querySelector('#message').value });
+      document.querySelector('#status').textContent = 'Mensagem exibida como texto.';
+    } catch {
+      document.querySelector('#status').textContent = 'Mensagem inválida. Limite de 500 unidades UTF-16.';
+    }
+  });
+</script>
+</html>
